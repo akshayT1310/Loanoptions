@@ -309,7 +309,7 @@ const field=(name,label,type="select",options=[],optional=false)=>({name,label,t
 const question=(heading,description,fields,condition)=>({heading,description,fields,condition});
 const FORM_SCHEMAS = {
   personal:[
-    question("How much cash do you need?","Choose the amount closest to what you need.",[field("loan_amount","Loan amount","select",["$100","$500","$1,000","$5,000,10,000"])]),
+    question("How much cash do you need?","Choose the amount closest to what you need.",[field("loan_amount","Loan amount","select",["$100","$500","$1,000","$5,000","$10,000"])]),
     question("How do you earn your income?","Select your primary income source.",[field("income_source","Income source","select",["Employment","Self-employment","Social Security","Disability benefits","Retirement","Unemployment benefits","Other"])]),
     question("Employer details","Self-employed or no employer? Leave these optional fields blank.",[field("employer_name","Employer name","text",[],true),field("job_title","Job title","text",[],true),field("employer_phone","Employer phone","tel",[],true)]),
     question("How often do you get paid?","",[field("pay_frequency","Pay frequency","select",["Weekly","Every two weeks","Twice a month","Monthly","Other"])]),
