@@ -675,7 +675,7 @@ function ApplyFlow({ initial="", categoryMode=false, onCategoryClose=()=>{} }) {
     return <label className="schema-field" key={item.name}><span>{item.label}{item.optional?" (optional)":""}</span><input type={item.type==="zip"?"text":item.type} inputMode={item.type==="zip"?"numeric":undefined} maxLength={item.type==="zip"?5:undefined} value={value} onChange={event=>updateValue(item,event.target.value)}/></label>;
   };
 
-  if(done)return <div className="apply-card done"><span><Icon type="check" size={38}/></span><h2>Form complete</h2><p>This is a demo form. Your information has not been submitted to an insurer or lender.</p></div>;
+  if(done)return <div className="apply-card done"><span><Icon type="check" size={38}/></span><h2>Let's Find Your Options</h2><p>This is a demo form. Your information has not been submitted to an insurer or lender.</p></div>;
   if(!categoryMode&&!schema)return <div className="apply-card"><h2>Choose a category</h2><p className="step-helper">Select a category to start its tailored form.</p><div className="apply-grid">{LOAN_TYPES.map(item=><button type="button" key={item.id} className={purpose===item.title?"selected":""} onClick={()=>{setPurpose(item.title);setStep(1);setError("");}}><Icon type={item.icon}/>{item.title}<Icon type="arrow" size={16}/></button>)}</div></div>;
   if(!currentStep)return null;
   const progressStep=step;
